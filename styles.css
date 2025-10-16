@@ -1,0 +1,159 @@
+body{
+    font-family: arial,sans-serif;
+    margin: 0;
+    padding: 0;
+  background: linear-gradient(90deg, #1b1b1b, #3ed5d6, #1b1b1b);
+  color: #e8ffe8; 
+}
+
+header{
+    
+    padding:20px ;
+    display: flex ;
+    flex-direction: row ;
+    justify-content: space-between ;
+     background: linear-gradient(90deg, #0aff99, #3ed5d6, #1b1b1b);
+  
+  
+    
+}
+
+
+.container-logo{
+    height:50px ;
+    width: 50px;
+}
+
+.container-logo img{
+    height:100% ;
+    width: 100%;
+    object-fit: contain;
+    border-radius: 30px;
+}
+
+
+
+.shadow{
+    box-shadow: 0 4px 8px rgb(34, 34, 34);
+}
+
+.main-container{
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: radial-gradient(circle at center, #39c639, #1b1b1b 70%);
+
+/* MODIFICADO
+    background-image: url('assets/fondo.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  */
+  
+}
+
+
+.main-container h1{
+margin-top: 40px;
+color: #0e1a0e; 
+font-family: "Oi", serif;
+
+}
+
+
+.main-container p{
+margin-top: 40px;
+color: #0e1a0e;
+}
+
+.main-container span{
+margin-top: 40px;
+ color: #0e1a0e;
+}
+
+.search{
+   margin-top: 40px;
+   display: flex;
+   justify-content: start;
+   align-items: center;
+   flex-direction: column;
+}
+
+
+.search input{
+    height: 30px; ;
+    width: 500px ;
+    border-radius: 15px; 
+}
+
+
+.search button{
+    height: 30px;
+    width: 100px;
+    border-radius: 15px;
+    margin-top: 20px;
+    background-color: #8267da;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+.person{
+ display: flex;
+  flex-wrap: wrap; 
+  gap: 10px;
+  justify-content: center;
+}
+
+.person img{
+ display: block;
+ margin-top: 20px;
+ 
+}
+
+
+.dark-mode{
+
+   background: linear-gradient(90deg, #dec97e, #5aff5a, #e1f835);
+    color: #1b1b1b;
+
+}
+.dark-mode header{
+     background: linear-gradient(90deg, #a0ff8f, #5aff5a, #3ed5d6);
+  
+    
+   
+}
+
+.dark-mode .main-container{   
+   background: linear-gradient(180deg, #fff15a 0%, #d9ffd9 100%);
+}
+
+.dark-mode .main-container h1{
+    color:  #343ec7;
+    
+}
+
+.dark-mode .main-container p {
+    color:  #343ec7
+    
+}
+
+.dark-mode .main-container span{
+    color:  #343ec7;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
